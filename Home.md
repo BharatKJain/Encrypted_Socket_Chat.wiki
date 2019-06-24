@@ -38,7 +38,12 @@ copy all the installed files in the system to the respective QT folders
 
 **PART 3-The Main Code**
 
-1)
+1) The ServerQT and ClientQT folder consist of the basic Socket Client and Server model:
+
+* To Run the code execute the ServerQT file first and click on start connection.
+* Then following server execute the client then start the client connection.
+* Now,starting from the client side 1st message is sent then server (first recieves the message from client ) sends message, pattern is repeated. 
+* Messing up the message pattern will cause the problems.
 
 2)
 
